@@ -1,0 +1,5 @@
+id,name,kind,cuisines,diet,locality,city,state,pincode,address,lat,lon,hours,cost_for_two,price_band,menu_items,url
+1001,Saravana Bhavan,restaurant,South Indian;Indian,pure-veg,T Nagar,Chennai,Tamil Nadu,600017,T Nagar Chennai,13.0418,80.2337,,400,2,20,
+1002,Adyar Ananda Bhavan,restaurant,South Indian;Indian,pure-veg,Adyar,Chennai,Tamil Nadu,600020,Adyar Chennai,13.0067,80.2570,,350,2,25,
+1003,Anjappar,restaurant,South Indian;Chettinad,,T Nagar,Chennai,Tamil Nadu,600017,T Nagar Chennai,13.0418,80.2337,,600,2,30,
+1004,Junior Kuppanna,restaurant,South Indian;Indian,,Velachery,Chennai,Tamil Nadu,600042,Velachery Chennai,12.9815,80.2180,,700,3,25,
