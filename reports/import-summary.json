@@ -1,0 +1,33 @@
+{
+  "rows_read": 260259,
+  "rejected": 583,
+  "rejected_reasons": {
+    "missing or invalid coordinates": 1,
+    "missing city": 1,
+    "name longer than 150 characters": 1,
+    "more than 60 km": 580
+  },
+  "merged_duplicates": 20107,
+  "unique_listings": 239569,
+  "already_in_database": 0,
+  "imported": 239569,
+  "with_hours": 132102,
+  "with_cost": 148572,
+  "with_cuisines": 199425,
+  "pure_veg": 7758,
+  "without_usable_hours": 107467,
+  "per_city": {
+    "Pimpri-Chinchwad": 21526,
+    "Hyderabad": 18725,
+    "Chennai": 49099,
+    "Dehradun": 10968,
+    "Thane": 18794,
+    "Lucknow": 19010,
+    "Coimbatore": 11952,
+    "Gurugram": 20181,
+    "Ahmedabad": 16811,
+    "Vadodara": 11100,
+    "Surat": 15511,
+    "Jaipur": 25892
+  }
+}

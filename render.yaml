@@ -1,0 +1,18 @@
+databases:
+  - name: biti-db
+    plan: free
+services:
+  - type: web
+    name: biti-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips="*"
+    healthCheckPath: /api/health
+    envVars:
+      - { key: ENVIRONMENT, value: production }
+      - { key: PYTHON_VERSION, value: "3.12.7" }
+      - { key: DATABASE_URL, fromDatabase: { name: biti-db, property: connectionString } }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: CORS_ORIGINS, sync: false }
+      - { key: FRONTEND_URL, sync: false }

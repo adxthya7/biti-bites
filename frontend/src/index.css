@@ -1,0 +1,25 @@
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/manrope";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-sans antialiased; }
+  h1, h2, h3 { @apply font-display tracking-tight; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-coral; }
+}
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold transition active:scale-[.97] disabled:opacity-50 disabled:pointer-events-none; }
+  .btn-primary { @apply bg-burgundy text-cream hover:bg-burgundy-700 shadow-sm; }
+  .btn-coral { @apply bg-coral text-white hover:bg-coral-600; }
+  .btn-ghost { @apply border border-ink/15 bg-white hover:border-burgundy hover:text-burgundy; }
+  .input { @apply w-full rounded-xl border border-ink/15 bg-white px-4 py-2.5 text-sm placeholder:text-ink/40 focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/20; }
+  .chip { @apply inline-flex items-center rounded-full border border-ink/15 bg-white px-3.5 py-1.5 text-sm font-medium transition hover:border-burgundy; }
+  .chip[aria-pressed="true"] { @apply border-burgundy bg-burgundy text-cream; }
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+}
+.skeleton { background: linear-gradient(90deg, #eee7de 25%, #f7f1e9 37%, #eee7de 63%); background-size: 400% 100%; animation: shimmer 1.4s ease infinite; }
+@keyframes shimmer { 0% { background-position: 100% 50%; } 100% { background-position: 0 50%; } }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
